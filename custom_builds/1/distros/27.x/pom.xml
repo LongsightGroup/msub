@@ -126,7 +126,6 @@
                 <module>wicket</module>
                 <module>admin-bulk-user-membership</module>
 
-                <module>attendance</module>
                 <module>blogwow</module>
                 <module>bbb-tool</module>
             </modules>
