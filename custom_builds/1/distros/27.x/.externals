@@ -1,0 +1,99 @@
+# Sakai CLE Externals
+# Updating: svn propset svn:externals -F .externals .
+# Corporate POM
+master https://github.com/LongsightGroup/sakai/branches/1-27.x/master
+
+# Core services
+common https://github.com/LongsightGroup/sakai/branches/1-27.x/common
+commons https://github.com/LongsightGroup/sakai/branches/1-27.x/commons
+content-review https://github.com/LongsightGroup/sakai/branches/1-27.x/content-review
+delegatedaccess https://github.com/LongsightGroup/sakai/branches/1-27.x/delegatedaccess
+emailtemplateservice https://github.com/LongsightGroup/sakai/branches/1-27.x/emailtemplateservice
+entitybroker https://github.com/LongsightGroup/sakai/branches/1-27.x/entitybroker
+external-calendaring-service https://github.com/LongsightGroup/sakai/branches/1-27.x/external-calendaring-service/
+hierarchy https://github.com/LongsightGroup/sakai/branches/1-27.x/hierarchy
+jsf2 https://github.com/LongsightGroup/sakai/branches/1-27.x/jsf2
+userauditservice https://github.com/LongsightGroup/sakai/branches/1-27.x/userauditservice
+
+# Core Sakai Tools
+access https://github.com/LongsightGroup/sakai/branches/1-27.x/access
+admin-tools  https://github.com/LongsightGroup/sakai/branches/1-27.x/admin-tools
+admin-su  https://github.com/LongsightGroup/sakai/branches/1-27.x/admin-su
+announcement https://github.com/LongsightGroup/sakai/branches/1-27.x/announcement
+archive https://github.com/LongsightGroup/sakai/branches/1-27.x/archive
+assignment https://github.com/LongsightGroup/sakai/branches/1-27.x/assignment
+lti https://github.com/LongsightGroup/sakai/branches/1-27.x/lti
+calendar https://github.com/LongsightGroup/sakai/branches/1-27.x/calendar
+chat https://github.com/LongsightGroup/sakai/branches/1-27.x/chat
+citations https://github.com/LongsightGroup/sakai/branches/1-27.x/citations
+cloud-content https://github.com/LongsightGroup/sakai/branches/1-27.x/cloud-content
+cloud-storage https://github.com/LongsightGroup/sakai/branches/1-27.x/cloud-storage
+config https://github.com/LongsightGroup/sakai/branches/1-27.x/config
+content https://github.com/LongsightGroup/sakai/branches/1-27.x/content
+conversations https://github.com/LongsightGroup/sakai/branches/1-27.x/conversations
+dashboard https://github.com/LongsightGroup/sakai/branches/1-27.x/dashboard
+dav https://github.com/LongsightGroup/sakai/branches/1-27.x/dav
+deploy https://github.com/LongsightGroup/sakai/branches/1-27.x/deploy
+edu-services https://github.com/LongsightGroup/sakai/branches/1-27.x/edu-services
+feedback https://github.com/LongsightGroup/sakai/branches/1-27.x/feedback
+gradebookng https://github.com/LongsightGroup/sakai/branches/1-27.x/gradebookng
+help https://github.com/LongsightGroup/sakai/branches/1-27.x/help
+jobscheduler https://github.com/LongsightGroup/sakai/branches/1-27.x/jobscheduler
+kernel https://github.com/LongsightGroup/sakai/branches/1-27.x/kernel
+lessonbuilder https://github.com/LongsightGroup/sakai/branches/1-27.x/lessonbuilder
+licenses https://github.com/LongsightGroup/sakai/branches/1-27.x/licenses
+login https://github.com/LongsightGroup/sakai/branches/1-27.x/login
+mailarchive https://github.com/LongsightGroup/sakai/branches/1-27.x/mailarchive
+mailsender https://github.com/LongsightGroup/sakai/branches/1-27.x/mailsender
+message https://github.com/LongsightGroup/sakai/branches/1-27.x/message
+msgcntr https://github.com/LongsightGroup/sakai/branches/1-27.x/msgcntr
+mycalendar https://github.com/LongsightGroup/sakai/branches/1-27.x/mycalendar
+myconnections https://github.com/LongsightGroup/sakai/branches/1-27.x/myconnections
+oauth https://github.com/LongsightGroup/sakai/branches/1-27.x/oauth
+oss-parent https://github.com/LongsightGroup/sakai/branches/1-27.x/oss-parent
+pack https://github.com/LongsightGroup/sakai/branches/1-27.x/pack
+pasystem https://github.com/LongsightGroup/sakai/branches/1-27.x/pasystem
+plus https://github.com/LongsightGroup/sakai/branches/1-27.x/plus
+podcasts https://github.com/LongsightGroup/sakai/branches/1-27.x/podcasts
+polls https://github.com/LongsightGroup/sakai/branches/1-27.x/polls
+portal https://github.com/LongsightGroup/sakai/branches/1-27.x/portal
+postem https://github.com/LongsightGroup/sakai/branches/1-27.x/postem
+presence https://github.com/LongsightGroup/sakai/branches/1-27.x/presence
+profile2 https://github.com/LongsightGroup/sakai/branches/1-27.x/profile2
+providers https://github.com/LongsightGroup/sakai/branches/1-27.x/providers
+reset-pass https://github.com/LongsightGroup/sakai/branches/1-27.x/reset-pass
+roster2 https://github.com/LongsightGroup/sakai/branches/1-27.x/roster2
+rsf https://github.com/LongsightGroup/sakai/branches/1-27.x/rsf
+rubrics https://github.com/LongsightGroup/sakai/branches/1-27.x/rubrics
+rwiki https://github.com/LongsightGroup/sakai/branches/1-27.x/rwiki
+samigo https://github.com/LongsightGroup/sakai/branches/1-27.x/samigo
+search https://github.com/LongsightGroup/sakai/branches/1-27.x/search
+sections https://github.com/LongsightGroup/sakai/branches/1-27.x/sections
+shortenedurl https://github.com/LongsightGroup/sakai/branches/1-27.x/shortenedurl
+simple-rss-portlet https://github.com/LongsightGroup/sakai/branches/1-27.x/simple-rss-portlet
+signup https://github.com/LongsightGroup/sakai/branches/1-27.x/signup
+site https://github.com/LongsightGroup/sakai/branches/1-27.x/site
+site-manage https://github.com/LongsightGroup/sakai/branches/1-27.x/site-manage
+sitedescription https://github.com/LongsightGroup/sakai/branches/1-27.x/sitedescription
+sitemembers https://github.com/LongsightGroup/sakai/branches/1-27.x/sitemembers
+sitestats https://github.com/LongsightGroup/sakai/branches/1-27.x/sitestats
+syllabus https://github.com/LongsightGroup/sakai/branches/1-27.x/syllabus
+textarea https://github.com/LongsightGroup/sakai/branches/1-27.x/textarea
+user https://github.com/LongsightGroup/sakai/branches/1-27.x/user
+usermembership https://github.com/LongsightGroup/sakai/branches/1-27.x/usermembership
+velocity https://github.com/LongsightGroup/sakai/branches/1-27.x/velocity
+web https://github.com/LongsightGroup/sakai/branches/1-27.x/web
+webapi https://github.com/LongsightGroup/sakai/branches/1-27.x/webapi
+webcomponents https://github.com/LongsightGroup/sakai/branches/1-27.x/webcomponents
+webjars https://github.com/LongsightGroup/sakai/branches/1-27.x/webjars
+wicket https://github.com/LongsightGroup/sakai/branches/1-27.x/wicket
+
+# Additional tools  - Uncomment after 22.x branch is completed
+attendance https://github.com/sakaicontrib/attendance/branches/22.x
+bbb-tool https://github.com/sakaicontrib/bbb-tool/branches/22.x
+blogwow https://github.com/sakaicontrib/blogwow/branches/22.x
+webservices https://github.com/LongsightGroup/webservices/branches/22.x
+
+## Customizations
+# login - SAML
+# config - tool name changes
