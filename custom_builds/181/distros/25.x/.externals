@@ -94,7 +94,7 @@ webjars https://github.com/LongsightGroup/sakai/branches/181-25.x/webjars
 wicket https://github.com/LongsightGroup/sakai/branches/181-25.x/wicket
 
 #Patcher options: "mavenoptions: <options>"
-#mavenoptions:-Psakai-23 -Psakai25.x 
+#mavenoptions:-Psakai-25 -Psakai25.x 
 
 # Additional tools  - Uncomment after 25.x branch is completed
 attendance https://github.com/sakaicontrib/attendance/branches/25.x
