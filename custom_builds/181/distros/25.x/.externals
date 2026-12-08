@@ -107,19 +107,20 @@ webservices https://github.com/LongsightGroup/webservices/branches/25.x
 
 # Build NPS Skins
 #end_command cd library
+#end_command echo "MAVEN_LOCAL_REPO=[$MAVEN_LOCAL_REPO]"
 
-#end_command mvn -B install sakai:deploy-exploded -Dsakai.skin.target=nps        -Dsakai.skin.customization.file=./src/skins/default/src/sass/themes/_nps.scss -Dmaven.tomcat.home=$SAKAI_TOMCAT_HOME -Dmaven.repo.local=$MAVEN_LOCAL_REPO -o
+#end_command mvn -B install sakai:deploy-exploded -Dsakai.skin.target=nps -Dsakai.skin.customization.file=./src/skins/default/src/sass/themes/_nps.scss -Dmaven.tomcat.home=$SAKAI_TOMCAT_HOME -Dmaven.repo.local=$MAVEN_LOCAL_REPO
 
 #end_command cp ./src/skins/default/images/npsonline.svg ./src/skins/default/images/logo.svg
-#end_command mvn -B install sakai:deploy-exploded -Dsakai.skin.target=npsonline  -Dsakai.skin.customization.file=./src/skins/default/src/sass/themes/_npsonline.scss -Dmaven.tomcat.home=$SAKAI_TOMCAT_HOME -Dmaven.repo.local=$MAVEN_LOCAL_REPO -o
+#end_command mvn -B install sakai:deploy-exploded -Dsakai.skin.target=npsonline  -Dsakai.skin.customization.file=./src/skins/default/src/sass/themes/_npsonline.scss -Dmaven.tomcat.home=$SAKAI_TOMCAT_HOME -Dmaven.repo.local=$MAVEN_LOCAL_REPO
 
 #end_command cp ./src/skins/default/images/hrcoe.svg ./src/skins/default/images/logo.svg
-#end_command mvn -B install sakai:deploy-exploded -Dsakai.skin.target=hrcoe      -Dsakai.skin.customization.file=./src/skins/default/src/sass/themes/_hrcoe.scss -Dmaven.tomcat.home=$SAKAI_TOMCAT_HOME -Dmaven.repo.local=$MAVEN_LOCAL_REPO -o
+#end_command mvn -B install sakai:deploy-exploded -Dsakai.skin.target=hrcoe      -Dsakai.skin.customization.file=./src/skins/default/src/sass/themes/_hrcoe.scss -Dmaven.tomcat.home=$SAKAI_TOMCAT_HOME -Dmaven.repo.local=$MAVEN_LOCAL_REPO
 
 #end_command cp ./src/skins/default/images/hsi.svg ./src/skins/default/images/logo.svg
-#end_command mvn -B install sakai:deploy-exploded -Dsakai.skin.target=hsi        -Dsakai.skin.customization.file=./src/skins/default/src/sass/themes/_hsi.scss -Dmaven.tomcat.home=$SAKAI_TOMCAT_HOME -Dmaven.repo.local=$MAVEN_LOCAL_REPO -o
+#end_command mvn -B install sakai:deploy-exploded -Dsakai.skin.target=hsi        -Dsakai.skin.customization.file=./src/skins/default/src/sass/themes/_hsi.scss -Dmaven.tomcat.home=$SAKAI_TOMCAT_HOME -Dmaven.repo.local=$MAVEN_LOCAL_REPO
 
 #end_command cp ./src/skins/default/images/moves.svg ./src/skins/default/images/logo.svg
-#end_command mvn -B install sakai:deploy-exploded -Dsakai.skin.target=moves      -Dsakai.skin.customization.file=./src/skins/default/src/sass/themes/_moves.scss -Dmaven.tomcat.home=$SAKAI_TOMCAT_HOME -Dmaven.repo.local=$MAVEN_LOCAL_REPO -o
+#end_command mvn -B install sakai:deploy-exploded -Dsakai.skin.target=moves      -Dsakai.skin.customization.file=./src/skins/default/src/sass/themes/_moves.scss -Dmaven.tomcat.home=$SAKAI_TOMCAT_HOME -Dmaven.repo.local=$MAVEN_LOCAL_REPO
 
 #end_command printf "Skin build complete\n\n" ; cd ../
